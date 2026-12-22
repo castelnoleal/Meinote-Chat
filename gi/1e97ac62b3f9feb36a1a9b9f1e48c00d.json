@@ -1,1 +1,1 @@
-{"games":{"5a7c5699b6fba407":{"kind":"ttt","opp":"444215","ts":1797980233657,"status":"active","by":"444215","nick":"","turn":"","tts":1797980310657,"ev":"move"},"cc790dbf77c659e4":{"kind":"ttt","opp":"444215","ts":1797980314588,"status":"invited","by":"444215","nick":""}}}
+{"games":{"5a7c5699b6fba407":{"kind":"ttt","opp":"444215","ts":1797980233657,"status":"done","by":"444215","nick":"","turn":"","tts":1797980315413,"ev":"over","result":"Draw"},"cc790dbf77c659e4":{"kind":"ttt","opp":"444215","ts":1797980314588,"status":"invited","by":"444215","nick":""}}}
