@@ -1,1 +1,1 @@
-{"id":"aa87ba4d7146e77e","kind":"ttt","p":["444146","444369"],"nick":{"444146":"Kobe","444369":"Choco"},"state":{"b":["","","","","","","X","",""],"t":"O"},"v":1,"status":"active","moves":["X → bottom-left"],"ts":1797968512943,"updated":1797968536445,"last":{"f":-1,"t":6}}
+{"id":"aa87ba4d7146e77e","kind":"ttt","p":["444146","444369"],"nick":{"444146":"Kobe","444369":"Choco"},"state":{"b":["","","","","","O","X","",""],"t":"X"},"v":2,"status":"active","moves":["X → bottom-left","O → right"],"ts":1797968512943,"updated":1797968546461,"last":{"f":-1,"t":5}}
